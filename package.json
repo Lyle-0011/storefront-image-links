@@ -1,0 +1,8 @@
+{
+  "name": "storefront-image-links",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "tsx src/storefront_image_service.ts", "test": "tsx src/storefront_image_service.test.ts", "typecheck": "tsc --noEmit"},
+  "dependencies": {"openai": "^4.80.0", "zod": "^3.24.0"},
+  "devDependencies": {"tsx": "^4.19.0", "typescript": "^5.7.0", "@types/node": "^22.0.0"}
+}
